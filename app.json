@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Saleh AI Pro",
+    "slug": "saleh-ai-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.salehaipro.app"
+    },
+    "plugins": [
+      "react-native-webview"
+    ]
+  }
+}
