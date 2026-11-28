@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "Saleh AI Pro",
@@ -10,6 +11,11 @@
     },
     "plugins": [
       "react-native-webview"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5b2a2dc2-3130-4f96-9d4c-2afe46cf932e"
+      }
+    }
   }
 }
